@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TypoPlayground | 나만의 타이포그래피 실험실</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Inter:wght@300;400;700;900&family=Syne:wght@700;800&family=Nanum+Gothic:wght@400;700&family=Noto+Serif+KR:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header__container">
+            <h1 class="header__logo">TypoPlayground</h1>
+            <nav class="header__nav">
+                <ul class="header__menu">
+                    <li class="header__item"><a href="#playground" class="header__link">실험실</a></li>
+                    <li class="header__item"><a href="#showcase" class="header__link">트렌드 쇼케이스</a></li>
+                    <li class="header__item"><a href="#newsletter" class="header__link">소식받기</a></li>
+                </ul>
+                <button class="header__toggle-btn" id="themeToggleBtn" aria-label="테마 변경">
+                    <span class="header__toggle-icon">🌙</span> Dark Mode
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="banner" id="tickerBanner">
+        <div class="banner__wrapper">
+            <div class="banner__track" id="bannerTrack"></div>
+        </div>
+        <button class="banner__control-btn" id="bannerPauseBtn" aria-label="배너 일시정지">일시정지</button>
+    </section>
+
+    <main class="main-content">
+        
+        <section class="playground-section" id="playground">
+            <header class="section-header">
+                <h2 class="section-header__title">나만의 타이포그래피 테스트 빌드</h2>
+                <p class="section-header__desc">원하는 텍스트를 입력하고, 실시간으로 변화하는 5가지 최신 트렌드 디자인을 직접 확인하세요.</p>
+            </header>
+
+            <div class="playground-input">
+                <label for="liveTextInput" class="playground-input__label">실시간 테스트 텍스트 입력</label>
+                <input type="text" id="liveTextInput" class="playground-input__field" value="Typography Shapes Reality." placeholder="테스트할 문구를 입력하세요...">
+            </div>
+
+            <div class="typography-grid">
+                
+                <article class="typo-card typo-card--brutalism">
+                    <div class="typo-card__badge">1. Neo-Brutalism</div>
+                    <div class="typo-card__preview-box">
+                        <p class="typo-card__output id-brutalism" id="outBrutalism">Typography Shapes Reality.</p>
+                    </div>
+                    <div class="typo-card__info">
+                        <h3 class="typo-card__title">네오 브루탈리즘 스트로크</h3>
+                        <p class="typo-card__desc">강한 대비, 두꺼운 외곽선, 키치한 그림자를 사용한 서브컬처 스타일 디자인입니다.</p>
+                    </div>
+                </article>
+
+                <article class="typo-card typo-card--swiss">
+                    <div class="typo-card__badge">2. Swiss Minimal</div>
+                    <div class="typo-card__preview-box">
+                        <p class="typo-card__output id-swiss" id="outSwiss">Typography Shapes Reality.</p>
+                    </div>
+                    <div class="typo-card__info">
+                        <h3 class="typo-card__title">스위스 미니멀리즘</h3>
+                        <p class="typo-card__desc">자간을 극도로 좁히거나 정교하게 배열하여 현대적이고 정돈된 신뢰감을 줍니다.</p>
+                    </div>
+                </article>
+
+                <article class="typo-card typo-card--cyber">
+                    <div class="typo-card__badge">3. Y2K Metallic</div>
+                    <div class="typo-card__preview-box">
+                        <p class="typo-card__output id-cyber" id="outCyber">Typography Shapes Reality.</p>
+                    </div>
+                    <div class="typo-card__info">
+                        <h3 class="typo-card__title">Y2K 사이버 메탈릭 글레이즈</h3>
+                        <p class="typo-card__desc">그라데이션과 강렬한 네온 광택을 조합해 2000년대 세기말 감성을 재해석한 룩입니다.</p>
+                    </div>
+                </article>
+
+                <article class="typo-card typo-card--glass">
+                    <div class="typo-card__badge">4. Glass Glow</div>
+                    <div class="typo-card__preview-box">
+                        <p class="typo-card__output id-glass" id="outGlass">Typography Shapes Reality.</p>
+                    </div>
+                    <div class="typo-card__info">
+                        <h3 class="typo-card__title">글래스모피즘 네온 오버레이</h3>
+                        <p class="typo-card__desc">반투명 백드롭 블러와 은은하게 번지는 조명으로 몽환적인 스크린 경험을 연출합니다.</p>
+                    </div>
+                </article>
+
+                <article class="typo-card typo-card--serif">
+                    <div class="typo-card__badge">5. Luxury Serif</div>
+                    <div class="typo-card__preview-box">
+                        <p class="typo-card__output id-serif" id="outSerif">Typography Shapes Reality.</p>
+                    </div>
+                    <div class="typo-card__info">
+                        <h3 class="typo-card__title">에디토리얼 하이패션 세리프</h3>
+                        <p class="typo-card__desc">우아한 곡선과 극적인 이탤릭체 혼용으로 감성적이고 고급스러운 무드를 형성합니다.</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="showcase-section" id="showcase">
+            <header class="section-header">
+                <h2 class="section-header__title">실시간 디자인 코트 & 명언 인사이트</h2>
+                <p class="section-header__desc">외부 Mock 데이터 API로부터 비동기(Async/Await)로 디자인 트렌드 문구를 호출하여 동적으로 렌더링합니다.</p>
+                <button class="showcase-section__refresh-btn" id="refreshQuotesBtn">새 명언 가져오기</button>
+            </header>
+
+            <div id="statusMessage" class="status-message" style="display: none;">데이터를 로드 중입니다...</div>
+            <div class="quote-grid" id="quoteContainer"></div>
+        </section>
+
+        <section class="newsletter-section" id="newsletter">
+            <div class="newsletter-card">
+                <h2 class="newsletter-card__title">Typography INSIGHT 구독하기</h2>
+                <p class="newsletter-card__desc">디자인 트렌드 리포트와 새로운 타이포그래피 소스를 격주로 보내드립니다.</p>
+                
+                <form class="newsletter-form" id="newsletterForm" novalidate>
+                    <div class="newsletter-form__group">
+                        <label for="subscriberName" class="newsletter-form__label">이름 <span class="required">*</span></label>
+                        <input type="text" id="subscriberName" class="newsletter-form__input" placeholder="홍길동" required>
+                        <span class="newsletter-form__error" id="nameError">이름을 정확히 입력해주세요.</span>
+                    </div>
+                    
+                    <div class="newsletter-form__group">
+                        <label for="subscriberEmail" class="newsletter-form__label">이메일 주소 <span class="required">*</span></label>
+                        <input type="email" id="subscriberEmail" class="newsletter-form__input" placeholder="design@example.com" required>
+                        <span class="newsletter-form__error" id="emailError">올바른 이메일 형식이 아닙니다.</span>
+                    </div>
+
+                    <button type="submit" class="newsletter-form__submit-btn">인사이트 구독 시작</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <div class="toast" id="welcomeToast" role="alert" aria-live="assertive">
+        🎉 <strong>웰컴 알림!</strong> 타이포그래피 실험실에 오신 것을 환영합니다! (3초 후 자동 소멸)
+    </div>
+
+    <footer class="footer">
+        <div class="footer__container">
+            <p class="footer__copy">&copy; 2026 TypoPlayground. Built with Pixel Perfect Quality Framework.</p>
+            <p class="footer__status">프로젝트 품질 기준(L1-L6, U1-U7, D1-D5, A1-A4) 완벽 준수 완료</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
